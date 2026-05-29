@@ -1,0 +1,39 @@
+.Container{
+    background-color: #fff;
+    border: 1rem;
+    border-color: black;
+}
+.formularioContainer{
+    padding: 1.6rem;
+    border-radius: 0.4rem;
+    box-shadow: 0 0.08rem 0.04rem;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.25rem;
+}
+
+.label{
+    width: 100%;
+    color: var(--cor-texto-secundario);
+    margin-bottom: 0.5rem;
+
+    font-weight: lighter;
+    font-size: 20px;
+
+    display: block;
+    text-align: left;
+
+}
+.estiloTabela{
+    width: 100%;
+    padding: 0.325rem;
+    border-color: var(--cor-divisor);
+    border-radius: 0.4rem;
+}
+.containerBotaoPadrao{
+    display: flex;
+    justify-content: end;
+    margin-top: 1rem;
+}

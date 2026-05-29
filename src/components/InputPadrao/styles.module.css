@@ -1,0 +1,17 @@
+.input{
+    width: 100%;
+    padding: 0.625rem;
+    border: 0.10rem solid var(--cor-divisor);
+    border-radius: 0.2rem;
+    font-family: var(--fonte-padrao);
+    background-color: #fff;
+    transition: 0.3s ease;
+}
+.input:focus{
+    outline: none;
+    border: var(--cor-primaria);
+    box-shadow: 0 0 0 0.1rem var(--cor-primaria-clara);
+}
+.input:disabled{
+    background-color: var(--cor-secundaria);
+}

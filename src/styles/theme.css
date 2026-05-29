@@ -1,0 +1,18 @@
+:root{
+    --cor-primaria: #0800ff;
+    --cor-primaria-clara: #62B2EB;
+    --cor-primaria-escura: #2A6BA1;
+    --cor-secundaria: #EFEFEF;
+    --cor-fundo-tela: #e6f2ff;
+    --cor-erro: #CE0000;
+    --cor-aviso: #F9A13A;
+    --cor-sucesso: #34B831;
+    --cor-info: #62B2EB;
+
+    --cor-texto-principal: #01090f;
+    --cor-texto-secundario: #5c5c5c;
+    --cor-texto-contraste: #ffffff;
+    --cor-divisor: #E0E0E0;
+
+    --fonte-padrão: "Helvetica", "sans-serif";
+}
